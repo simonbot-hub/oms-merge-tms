@@ -1,4 +1,4 @@
-"""A minimal workflow with a start node and an end node."""
+"""A minimal four-node workflow: 开始, 进行中1, 进行中3, 结束."""
 
 from dataclasses import dataclass
 from typing import Callable
@@ -11,17 +11,27 @@ class Node:
 
 
 def start() -> None:
-    print("start")
+    print("开始")
+
+
+def in_progress_1() -> None:
+    print("进行中1")
+
+
+def in_progress_3() -> None:
+    print("进行中3")
 
 
 def end() -> None:
-    print("end")
+    print("结束")
 
 
 def build_workflow() -> list[Node]:
     return [
-        Node("start", start),
-        Node("end", end),
+        Node("开始", start),
+        Node("进行中1", in_progress_1),
+        Node("进行中3", in_progress_3),
+        Node("结束", end),
     ]
 
 
