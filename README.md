@@ -12,4 +12,4 @@ Run the workflow with Python 3.9+:
 python workflow.py
 ```
 
-It runs two nodes in order: `start`, then `end`. Each node prints its own name.
+It runs four nodes in order: `开始`, `进行中1`, `进行中3`, then `结束`. Each node prints its own name.
